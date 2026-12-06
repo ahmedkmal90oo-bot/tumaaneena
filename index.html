@@ -4,6 +4,11 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#123d32">
+<link rel="icon" type="image/svg+xml" href="icon.svg">
+<link rel="apple-touch-icon" href="icon.svg">
+<link rel="manifest" href="manifest.json">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="طمأنينة">
 <meta name="description" content="طمأنينة - رفيق الذكر والقرآن">
 <title>طُمَأْنِينَة | رفيق الذكر والقرآن</title>
 <style>
@@ -51,7 +56,7 @@ footer{text-align:center;color:var(--muted);font-size:12px;padding:25px 10px}
   <button class="iconbtn" id="themeBtn" aria-label="تغيير المظهر">☾ المظهر</button>
  </div>
  <div class="hero">
-  <p class="verse">﴿ الَّذِينَ آمَنُوا وَتَطْمَئِنُّ قُلُوبُهُم بِذِكْرِ اللَّهِ ۗ أَلَا بِذِكْرِ اللَّهِ تَطْمَئِنُّ الْقُلُوبُ ﴾</p>
+  <p class="verse">﴿ الَّذِينَ آمَنُوا وَتَطْمَئِنُّ قُلُوبُهُم بِذِكْرِ اللَّهِ ۗ أَلَا بِذِكْرِ اللَّهِ تَطْمَئِنُّ الْقُلُوبُ ﴾</p>
   <small>سورة الرعد — الآية ٢٨</small>
  </div>
 </header>
@@ -71,7 +76,7 @@ footer{text-align:center;color:var(--muted);font-size:12px;padding:25px 10px}
    <div class="card"><div class="muted">إجمالي تسبيحاتك المسجلة</div><div class="stat" id="totalStat">٠</div><div class="muted">على هذا الجهاز والمتصفح</div></div>
    <div class="card"><div class="muted">إنجاز الورد اليوم</div><div class="stat" id="wirdStat">٠٪</div><div class="progress"><span id="homeProgress"></span></div><div class="muted" id="wirdCaption">ابدأ بخطوة بسيطة اليوم</div></div>
    <div class="card"><h3>ابدأ بالذكر</h3><p class="muted">اختر ذكرًا وابدأ العد بهدوء، ويمكنك تعديل الهدف كما يناسبك.</p><button class="primary" data-goto="tasbeeh">فتح المسبحة</button></div>
-   <div class="card"><h3>آية اليوم</h3><p class="arabic">﴿ وَمَن يَتَوَكَّلْ عَلَى اللَّهِ فَهُوَ حَسْبُهُ ﴾</p><div class="source">جزء من سورة الطلاق — الآية ٣</div><button class="secondary" data-goto="quran">قراءة آيات أخرى</button></div>
+   <div class="card"><h3>آية اليوم</h3><p class="arabic">﴿ وَمَن يَتَوَكَّلْ عَلَى اللَّهِ فَهُوَ حَسْبُهُ ﴾</p><div class="source">جزء من سورة الطلاق — الآية ٣</div><button class="secondary" data-goto="quran">قراءة آيات أخرى</button></div>
   </div>
   <div class="notice">هذا الموقع أداة مساعدة للتذكير والتنظيم، وليس مصدرًا للإفتاء. لا يحدد أعدادًا لازمة للعبادة ولا يَعِد بنتائج دنيوية؛ اجعل الذكر خالصًا لله وعلى هدي صحيح.</div>
  </section>
@@ -148,10 +153,10 @@ footer{text-align:center;color:var(--muted);font-size:12px;padding:25px 10px}
  <section id="duas" class="panel">
   <div class="card">
    <h2>أدعية من القرآن الكريم</h2>
-   <div class="item"><div class="arabic">﴿ رَبَّنَا آتِنَا فِي الدُّنْيَا حَسَنَةً وَفِي الْآخِرَةِ حَسَنَةً وَقِنَا عَذَابَ النَّارِ ﴾</div><div class="source">سورة البقرة — الآية ٢٠١.</div><button class="secondary copyBtn" data-copy="ربنا آتنا في الدنيا حسنة وفي الآخرة حسنة وقنا عذاب النار">نسخ الدعاء</button></div>
-   <div class="item"><div class="arabic">﴿ رَبِّ اشْرَحْ لِي صَدْرِي ۝ وَيَسِّرْ لِي أَمْرِي ﴾</div><div class="source">سورة طه — الآيتان ٢٥–٢٦.</div><button class="secondary copyBtn" data-copy="رب اشرح لي صدري ويسر لي أمري">نسخ الدعاء</button></div>
-   <div class="item"><div class="arabic">﴿ رَبَّنَا لَا تُزِغْ قُلُوبَنَا بَعْدَ إِذْ هَدَيْتَنَا وَهَبْ لَنَا مِن لَّدُنكَ رَحْمَةً ۚ إِنَّكَ أَنتَ الْوَهَّابُ ﴾</div><div class="source">سورة آل عمران — الآية ٨.</div><button class="secondary copyBtn" data-copy="ربنا لا تزغ قلوبنا بعد إذ هديتنا وهب لنا من لدنك رحمة إنك أنت الوهاب">نسخ الدعاء</button></div>
-   <div class="item"><div class="arabic">﴿ رَبِّ اغْفِرْ لِي وَلِوَالِدَيَّ وَلِلْمُؤْمِنِينَ يَوْمَ يَقُومُ الْحِسَابُ ﴾</div><div class="source">سورة إبراهيم — الآية ٤١.</div><button class="secondary copyBtn" data-copy="رب اغفر لي ولوالدي وللمؤمنين يوم يقوم الحساب">نسخ الدعاء</button></div>
+   <div class="item"><div class="arabic">﴿ رَبَّنَا آتِنَا فِي الدُّنْيَا حَسَنَةً وَفِي الْآخِرَةِ حَسَنَةً وَقِنَا عَذَابَ النَّارِ ﴾</div><div class="source">سورة البقرة — الآية ٢٠١.</div><button class="secondary copyBtn" data-copy="ربنا آتنا في الدنيا حسنة وفي الآخرة حسنة وقنا عذاب النار">نسخ الدعاء</button></div>
+   <div class="item"><div class="arabic">﴿ رَبِّ اشْرَحْ لِي صَدْرِي ۝ وَيَسِّرْ لِي أَمْرِي ﴾</div><div class="source">سورة طه — الآيتان ٢٥–٢٦.</div><button class="secondary copyBtn" data-copy="رب اشرح لي صدري ويسر لي أمري">نسخ الدعاء</button></div>
+   <div class="item"><div class="arabic">﴿ رَبَّنَا لَا تُزِغْ قُلُوبَنَا بَعْدَ إِذْ هَدَيْتَنَا وَهَبْ لَنَا مِن لَّدُنكَ رَحْمَةً ۚ إِنَّكَ أَنتَ الْوَهَّابُ ﴾</div><div class="source">سورة آل عمران — الآية ٨.</div><button class="secondary copyBtn" data-copy="ربنا لا تزغ قلوبنا بعد إذ هديتنا وهب لنا من لدنك رحمة إنك أنت الوهاب">نسخ الدعاء</button></div>
+   <div class="item"><div class="arabic">﴿ رَبِّ اغْفِرْ لِي وَلِوَالِدَيَّ وَلِلْمُؤْمِنِينَ يَوْمَ يَقُومُ الْحِسَابُ ﴾</div><div class="source">سورة إبراهيم — الآية ٤١.</div><button class="secondary copyBtn" data-copy="رب اغفر لي ولوالدي وللمؤمنين يوم يقوم الحساب">نسخ الدعاء</button></div>
   </div>
  </section>
 
@@ -239,6 +244,14 @@ footer{text-align:center;color:var(--muted);font-size:12px;padding:25px 10px}
  'القارعة','التكاثر','العصر','الهمزة','الفيل','قريش','الماعون','الكوثر','الكافرون','النصر',
  'المسد','الإخلاص','الفلق','الناس'
  ];
+ // Standard number of ayat per surah (1..114), sum = 6236. Needed because the
+ // Tanzil plain-text export below has no sura/ayah markers in the lines themselves.
+ const SURAH_AYAH_COUNTS = [
+ 7,286,200,176,120,165,206,75,129,109,123,111,43,52,99,128,111,110,98,135,112,78,118,64,77,
+ 227,93,88,69,60,34,30,73,54,45,83,182,88,75,85,54,53,89,59,37,35,38,29,18,45,60,49,62,55,78,
+ 96,29,22,24,13,14,11,11,18,12,12,30,52,52,44,28,28,20,56,40,31,50,40,46,42,29,19,36,25,22,17,
+ 19,26,30,20,15,21,11,8,8,19,5,8,8,11,11,8,3,9,5,4,7,3,6,3,5,4,5,6
+ ];
  const ADHKAR = [
   {cat:'الاستيقاظ والنوم',title:'دعاء الاستيقاظ',text:'الحمد لله الذي أحيانا بعد ما أماتنا، وإليه النشور.',ref:'صحيح البخاري (6312)، وصحيح مسلم (2711).'},
   {cat:'الاستيقاظ والنوم',title:'دعاء النوم',text:'باسمك اللهم أموت وأحيا.',ref:'صحيح البخاري، كتاب الدعوات.'},
@@ -259,6 +272,8 @@ footer{text-align:center;color:var(--muted);font-size:12px;padding:25px 10px}
   {cat:'الوضوء والصلاة',title:'دعاء بعد الوضوء',text:'اللهم اجعلني من التوابين واجعلني من المتطهرين.',ref:'سنن الترمذي (55).'},
   {cat:'المنزل والمسجد',title:'الخروج من المنزل',text:'بسم الله، توكلت على الله، ولا حول ولا قوة إلا بالله.',ref:'سنن أبي داود (5095)، وسنن الترمذي (3426).'},
   {cat:'المنزل والمسجد',title:'دخول المنزل',text:'بسم الله ولجنا، وبسم الله خرجنا، وعلى الله ربنا توكلنا، ثم ليسلم على أهله.',ref:'سنن أبي داود (5096).'},
+  {cat:'المنزل والمسجد',title:'دخول المسجد',text:'اللهم افتح لي أبواب رحمتك.',ref:'صحيح مسلم (713).'},
+  {cat:'المنزل والمسجد',title:'الخروج من المسجد',text:'اللهم إني أسألك من فضلك.',ref:'صحيح مسلم (713).'},
   {cat:'المنزل والمسجد',title:'دخول الخلاء',text:'اللهم إني أعوذ بك من الخبث والخبائث.',ref:'صحيح البخاري (142)، وصحيح مسلم (375).'},
   {cat:'المنزل والمسجد',title:'الخروج من الخلاء',text:'غفرانك.',ref:'سنن أبي داود (30)، وسنن الترمذي (7)، وسنن ابن ماجه (300).'},
   {cat:'الهم والدين والكرب',title:'قضاء الدين',text:'اللهم اكفني بحلالك عن حرامك، وأغنني بفضلك عمن سواك.',ref:'سنن الترمذي (3563).'},
@@ -302,13 +317,16 @@ footer{text-align:center;color:var(--muted);font-size:12px;padding:25px 10px}
  }
  function parseQuran(raw){
   raw=raw.replace(/^\uFEFF/,'');
-  const out=Array.from({length:114},()=>[]);
-  raw.split(/\r?\n/).forEach(line=>{
-   if(!line||line.startsWith('#'))return;
-   const m=line.match(/^(\d+)\|(\d+)\|(.*)$/);
-   if(m){const s=Number(m[1]),a=Number(m[2]);if(s>=1&&s<=114&&a>0)out[s-1].push({ayah:a,text:m[3]});}
-  });
-  if(out.length!==114||out.some((a)=>a.length===0)||out.reduce((n,a)=>n+a.length,0)!==6236)throw new Error('عدد الآيات أو تنسيق المصدر غير مطابق للمتوقع (6236 آية).');
+  // The Tanzil plain-text export has one ayah per line, in order, with no
+  // sura/ayah numbers and no separator — comment lines start with '#'.
+  const lines=raw.split(/\r?\n/).filter(l=>l&&!l.startsWith('#'));
+  if(lines.length!==6236)throw new Error('عدد أسطر النص المحمّل ('+lines.length+') لا يطابق العدد المتوقع (6236 آية). قد يكون تنسيق المصدر قد تغيّر.');
+  const out=[];let i=0;
+  for(let s=0;s<114;s++){
+   const rows=[];
+   for(let a=1;a<=SURAH_AYAH_COUNTS[s];a++){rows.push({ayah:a,text:lines[i]});i++;}
+   out.push(rows);
+  }
   return out;
  }
  function renderSurah(){
@@ -335,7 +353,6 @@ footer{text-align:center;color:var(--muted);font-size:12px;padding:25px 10px}
     const res=await fetch(QURAN_URL,{cache:'force-cache'});
     if(!res.ok)throw new Error('تعذر الوصول إلى مصدر النص ('+res.status+').');
     raw=await res.text();
-    // Validate before saving: only accept the expected 114 surahs / 6,236 ayahs.
     quranRows=parseQuran(raw);
     await storeQuran(raw);
    }else{quranRows=parseQuran(raw);}
@@ -355,4 +372,4 @@ footer{text-align:center;color:var(--muted);font-size:12px;padding:25px 10px}
 })();
 </script>
 </body>
-                                          </html>
+   </html>
