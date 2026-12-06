@@ -1,0 +1,16 @@
+{
+  "name": "طُمَأْنِينَة — رفيق الذكر والقرآن",
+  "short_name": "طمأنينة",
+  "description": "مساحة بسيطة للذكر والتدبر وتنظيم الورد اليومي، بلا إعلانات أو حسابات.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "lang": "ar",
+  "dir": "rtl",
+  "background_color": "#123d32",
+  "theme_color": "#123d32",
+  "icons": [
+    { "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
+  ]
+}
